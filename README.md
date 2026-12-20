@@ -8,10 +8,6 @@ Explore the interactive dashboards on Tableau Public:
 
 **[View my Tableau Public portfolio](https://public.tableau.com/app/profile/sri.p5888/vizzes)**
 
-### Dashboard Preview
-
-![Hospital Insights 2023–25 dashboard](Dashboard/Healthcare_Dashboard.webp)
-
 ## Project Overview
 
 The project uses Excel for data preparation and exploratory analysis, SQL for querying and aggregating patient data, and Tableau for visualising key healthcare metrics.
